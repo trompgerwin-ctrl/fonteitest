@@ -1,0 +1,1 @@
+{\n  "name": "monorepo",\n  "private": true,\n  "workspaces": [\n    "apps/*",\n    "packages/*"\n  ],\n  "scripts": {\n    "dev": "concurrently \"pnpm -C apps/mobile dev\" \"pnpm -C apps/api start\"",\n    "lint": "eslint . --ext .ts,.tsx",\n    "typecheck": "tsc --noEmit"\n  }\n}
